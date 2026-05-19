@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1779050825652,
+    "name": "Test",
+    "comment": "Nice",
+    "rating": 5,
+    "createdAt": "2026-05-17T20:47:05.652Z"
+  },
+  {
+    "id": 1779051010087,
+    "name": "John Maina",
+    "comment": "I loved how they manage time, your services are excellent",
+    "rating": 4,
+    "createdAt": "2026-05-17T20:50:10.087Z"
+  },
+  {
+    "id": 1779052703219,
+    "name": "CLI Test",
+    "comment": "Works",
+    "rating": 5,
+    "createdAt": "2026-05-17T21:18:23.219Z"
+  },
+  {
+    "id": 1779052752570,
+    "name": "BrowserSim",
+    "comment": "Testing from page",
+    "rating": 5,
+    "createdAt": "2026-05-17T21:19:12.570Z"
+  },
+  {
+    "id": 1779052783554,
+    "name": "PlaywrightTest",
+    "comment": "Page submit test",
+    "rating": 5,
+    "createdAt": "2026-05-17T21:19:43.554Z"
+  }
+]
